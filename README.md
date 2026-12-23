@@ -13,6 +13,16 @@ and a dynamically generated last-updated timestamp.
 validates scores from 0 to 100, calculates averages and letter grades, and
 ranks students from highest average to lowest.
 
+## Homework 4: University Course Registration Database
+
+`university_db.sql` creates the complete `university_db` MySQL database. It
+includes departments, instructors, students, courses, semesters, and enrollments,
+with foreign keys, unique constraints, checks, defaults, and realistic sample data.
+
+- Entry page: `homework4.php`
+- SQL deliverable: `university_db.sql`
+- Run locally: `http://localhost/php-portfolio/homework4.php`
+
 ## Homework 3: Registration and Survey
 
 The multi-page form flow consists of:
