@@ -1,22 +1,36 @@
 # INS3064 PHP Projects
 
-Small PHP projects for INS3064.
+Small PHP projects built for INS3064.
 
 ## Portfolio
 
-The personal portfolio page (`portfolio.php`) includes a short bio, education,
-technical skills, interests, and a timestamp generated with `date()`.
+`portfolio.php` presents personal information, education, skills, interests,
+and a dynamically generated last-updated timestamp.
 
 ## Student Grade Calculator
 
-The grade calculator (`gradecalculator.php`) accepts student names and four
-assessment scores, then shows averages, high and low scores, letter grades, and
-a ranking sorted by average.
+`gradecalculator.php` accepts student names and four assessment scores. It
+validates scores from 0 to 100, calculates averages and letter grades, and
+ranks students from highest average to lowest.
 
-## Run locally
+## Homework 3: Registration and Survey
 
-1. Put this repository folder inside XAMPP's `htdocs` directory.
+The multi-page form flow consists of:
+
+- `homework3.php` - entry point
+- `register.php` - registration with server-side validation
+- `survey.php` - survey with session protection
+- `summary.php` - collected-data summary and start-over flow
+- `styles.css` - shared responsive styling
+
+The session is maintained across all three steps and is cleared by the
+Start Over button.
+
+## Run locally with XAMPP
+
+1. Put the `php-portfolio` folder inside XAMPP's `htdocs` directory.
 2. Start Apache from the XAMPP Control Panel.
-3. Open either page in your browser:
-	- `http://localhost/ins3064-24071522/portfolio.php`
-	- `http://localhost/ins3064-24071522/gradecalculator.php`
+3. Open the applications:
+   - `http://localhost/php-portfolio/portfolio.php`
+   - `http://localhost/php-portfolio/gradecalculator.php`
+   - `http://localhost/php-portfolio/homework3.php`
